@@ -11,19 +11,19 @@
 
 ---
 
-## 📅 Latest Snapshot: `09 December 2026, 21:54 UTC`
+## 📅 Latest Snapshot: `12 December 2026, 00:00 UTC`
 
 ### 🔥 Top Trending Open-Source AI Repositories
 Repositories gaining high momentum across the open-source developer ecosystem:
 
 | Repository | Stars | Language | Key Focus & Topics |
 | :--- | :---: | :---: | :--- |
-| **[morluto/rea](https://github.com/morluto/rea)** — *Reverse engineer anything, Reimagine everything. RE anything from app behavior down t...* | ⭐ 494,635 | `TypeScript` | `agent-skills` `ai` `android` `claude-code` |
-| **[openclaw/openclaw](https://github.com/openclaw/openclaw)** — *The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ...* | ⭐ 395,933 | `TypeScript` | `ai` `assistant` `crustacean` `molty` |
-| **[obra/superpowers](https://github.com/obra/superpowers)** — *An agentic skills framework & software development methodology that works....* | ⭐ 335,451 | `Shell` | `ai` `brainstorming` `coding` `obra` |
-| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — *The agent that grows with you...* | ⭐ 269,646 | `Python` | `ai` `ai-agent` `ai-agents` `anthropic` |
-| **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** — *Firecrawl is the knowledge infrastructure to make your agents smarter. It connects yo...* | ⭐ 218,669 | `TypeScript` | `ai` `ai-agents` `ai-crawler` `ai-scraping` |
-| **[n8n-io/n8n](https://github.com/n8n-io/n8n)** — *Fair-code workflow automation platform with native AI capabilities. Combine visual bu...* | ⭐ 213,585 | `TypeScript` | `ai` `apis` `automation` `cli` |
+| **[morluto/rea](https://github.com/morluto/rea)** — *Reverse engineer anything, Reimagine everything. RE anything from app behavior down t...* | ⭐ 496,661 | `TypeScript` | `agent-skills` `ai` `android` `claude-code` |
+| **[openclaw/openclaw](https://github.com/openclaw/openclaw)** — *The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ...* | ⭐ 396,020 | `TypeScript` | `ai` `assistant` `crustacean` `molty` |
+| **[obra/superpowers](https://github.com/obra/superpowers)** — *An agentic skills framework & software development methodology that works....* | ⭐ 336,441 | `Shell` | `ai` `brainstorming` `coding` `obra` |
+| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — *The agent that grows with you...* | ⭐ 270,698 | `Python` | `ai` `ai-agent` `ai-agents` `anthropic` |
+| **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** — *Firecrawl is the knowledge infrastructure to make your agents smarter. It connects yo...* | ⭐ 219,465 | `TypeScript` | `ai` `ai-agents` `ai-crawler` `ai-scraping` |
+| **[n8n-io/n8n](https://github.com/n8n-io/n8n)** — *Fair-code workflow automation platform with native AI capabilities. Combine visual bu...* | ⭐ 213,878 | `TypeScript` | `ai` `apis` `automation` `cli` |
 
 ---
 
@@ -32,12 +32,12 @@ State-of-the-art architectures and checkpoints trending on Hugging Face:
 
 | Model Identifier | Primary Task | Community Likes | Direct Link |
 | :--- | :---: | :---: | :---: |
-| **`Qwen/Qwen3.8-27B`** | `image-text-to-text` | ❤️ 21,275 | [Inspect Model →](https://huggingface.co/Qwen/Qwen3.8-27B) |
-| **`black-forest-labs/FLUX.1-dev`** | `text-to-image` | ❤️ 16,187 | [Inspect Model →](https://huggingface.co/black-forest-labs/FLUX.1-dev) |
-| **`Lightricks/LTX-2.5`** | `image-to-video` | ❤️ 14,946 | [Inspect Model →](https://huggingface.co/Lightricks/LTX-2.5) |
-| **`deepseek-ai/DeepSeek-R1`** | `text-generation` | ❤️ 13,716 | [Inspect Model →](https://huggingface.co/deepseek-ai/DeepSeek-R1) |
-| **`moonshotai/Kimi-K3`** | `image-text-to-text` | ❤️ 11,915 | [Inspect Model →](https://huggingface.co/moonshotai/Kimi-K3) |
-| **`stabilityai/stable-diffusion-xl-base-1.0`** | `text-to-image` | ❤️ 8,437 | [Inspect Model →](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) |
+| **`Qwen/Qwen3.8-27B`** | `image-text-to-text` | ❤️ 21,393 | [Inspect Model →](https://huggingface.co/Qwen/Qwen3.8-27B) |
+| **`black-forest-labs/FLUX.1-dev`** | `text-to-image` | ❤️ 16,213 | [Inspect Model →](https://huggingface.co/black-forest-labs/FLUX.1-dev) |
+| **`Lightricks/LTX-2.5`** | `image-to-video` | ❤️ 15,231 | [Inspect Model →](https://huggingface.co/Lightricks/LTX-2.5) |
+| **`deepseek-ai/DeepSeek-R1`** | `text-generation` | ❤️ 13,721 | [Inspect Model →](https://huggingface.co/deepseek-ai/DeepSeek-R1) |
+| **`moonshotai/Kimi-K3`** | `image-text-to-text` | ❤️ 11,931 | [Inspect Model →](https://huggingface.co/moonshotai/Kimi-K3) |
+| **`Qwen/Qwen4-35B-A3B`** | `image-text-to-text` | ❤️ 8,537 | [Inspect Model →](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 
 ---
 
